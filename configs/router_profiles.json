@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-11-29",
+  "portal_url": "https://ai.wanhe.info/network-env/",
+  "tools_url": "https://ai.wanhe.info/tools/network-check/",
+  "tiers": [
+    {
+      "id": "static_residential",
+      "name": "安心专享静态家宽",
+      "price_cny": 299,
+      "best_for": [
+        "Claude Pro/Max",
+        "WhatsApp 外贸主号",
+        "独立站运营"
+      ]
+    },
+    {
+      "id": "tiktok_live_line",
+      "name": "TikTok 直播独享专线",
+      "price_cny": 699,
+      "best_for": [
+        "TikTok 美区带货直播",
+        "高频短视频防 0 播放",
+        "OBS 低抖动推流"
+      ]
+    },
+    {
+      "id": "soft_router_bundle",
+      "name": "旗舰软路由硬件一体化套餐 (3个月起)",
+      "price_cny": 999,
+      "gift_hardware_cny": 1999,
+      "best_for": [
+        "多设备一机一 WiFi 物理隔离",
+        "工作室/团队防员工忘开代理",
+        "免费安装与全天候运维"
+      ]
+    }
+  ],
+  "region_expected_utc": {
+    "US": [
+      -8,
+      -5
+    ],
+    "UK": [
+      0,
+      1
+    ],
+    "DE": [
+      1,
+      2
+    ],
+    "JP": [
+      9,
+      9
+    ],
+    "SG": [
+      8,
+      8
+    ]
+  }
+}
